@@ -1,0 +1,3 @@
+/home/giroum/client-server/build/CMakeFiles/myserver.dir
+/home/giroum/client-server/build/CMakeFiles/edit_cache.dir
+/home/giroum/client-server/build/CMakeFiles/rebuild_cache.dir
